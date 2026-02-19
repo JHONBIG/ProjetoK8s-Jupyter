@@ -1,0 +1,30 @@
+apiVersion: v1
+kind: Service
+metadata:
+  creationTimestamp: "2026-02-08T21:59:22Z"
+  labels:
+    app: jupyter-app
+  name: jupyter-svc
+  namespace: jupyter
+  resourceVersion: "3811"
+  uid: 1a21feac-6907-4c75-b785-6b629edf2d39
+spec:
+  clusterIP: 10.43.5.71
+  clusterIPs:
+  - 10.43.5.71
+  externalTrafficPolicy: Cluster
+  internalTrafficPolicy: Cluster
+  ipFamilies:
+  - IPv4
+  ipFamilyPolicy: SingleStack
+  ports:
+  - nodePort: 30000
+    port: 8888
+    protocol: TCP
+    targetPort: 8888
+  selector:
+    app: jupyter-app
+  sessionAffinity: None
+  type: NodePort
+status:
+  loadBalancer: {}

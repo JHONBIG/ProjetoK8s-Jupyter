@@ -1,9 +1,9 @@
-apiVersion: v1 
+apiVersion: v1
 kind: Namespace
 metadata:
   name: jupyter
-annotations:
+  annotations:
     desc: "Namespace da aplicação Jupyter Notebook"
     proj: "Projeto k8s final do curso"
     owner: "Jonathan Souza"
-    phone: (71) 988980670
+    phone: "(71) 988980670"
